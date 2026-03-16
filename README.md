@@ -92,14 +92,22 @@ python -m http.server 3997 --bind 0.0.0.0
 
 游戏已成功部署到CloudBase，可在线访问：
 
-🎮 **在线游戏地址**：[部署URL待定]
+🎮 **在线游戏地址**：https://huijin-5glva7gr2f75ab34-1410833878.tcloudbaseapp.com/hundouluo/
 
 ### 部署信息
 
 - **环境ID**: huijin-5glva7gr2f75ab34
 - **环境名称**: huijin
+- **部署路径**: /hundouluo
 - **部署文件**: HunDouLuo.html
+- **静态网站域名**: https://huijin-5glva7gr2f75ab34-1410833878.tcloudbaseapp.com
 - **状态**: 已上线
+
+### CloudBase控制台
+
+访问CloudBase控制台管理环境：
+- 静态网站托管：https://tcb.cloud.tencent.com/dev?envId=huijin-5glva7gr2f75ab34#/static-hosting
+- 环境概览：https://tcb.cloud.tencent.com/dev?envId=huijin-5glva7gr2f75ab34#/overview
 
 ## Gitee仓库
 
