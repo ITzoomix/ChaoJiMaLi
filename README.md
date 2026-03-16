@@ -60,22 +60,25 @@ python -m http.server 3998 --bind 0.0.0.0
 
 仓库地址：https://gitee.com/itzoomixhk/90tank
 
-## CloudBase部署（待完成）
+## CloudBase部署
 
-### 部署步骤
+游戏已成功部署到CloudBase，可在线访问：
 
-1. 登录CloudBase：在IDE集成菜单中点击CloudBase完成授权
-2. 选择或创建环境
-3. 上传index.html到静态网站托管
-4. 访问部署后的URL
+🎮 **在线游戏地址**：https://huijin-5glva7gr2f75ab34-1410833878.tcloudbaseapp.com/tankgame/
 
-### 手动部署方式
+### 部署信息
 
-也可以通过CloudBase控制台手动部署：
-1. 访问：https://tcb.cloud.tencent.com
-2. 进入静态网站托管
-3. 上传index.html文件
-4. 获取访问URL
+- **环境ID**: huijin-5glva7gr2f75ab34
+- **环境名称**: huijin
+- **部署路径**: /tankgame
+- **静态网站域名**: https://huijin-5glva7gr2f75ab34-1410833878.tcloudbaseapp.com
+- **状态**: 已上线
+
+### CloudBase控制台
+
+访问CloudBase控制台管理环境：
+- 静态网站托管：https://tcb.cloud.tencent.com/dev?envId=huijin-5glva7gr2f75ab34#/static-hosting
+- 环境概览：https://tcb.cloud.tencent.com/dev?envId=huijin-5glva7gr2f75ab34#/overview
 
 ## 许可证
 
