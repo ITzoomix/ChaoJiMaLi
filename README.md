@@ -64,13 +64,13 @@ python -m http.server 3998 --bind 0.0.0.0
 
 游戏已成功部署到CloudBase，可在线访问：
 
-🎮 **在线游戏地址**：https://huijin-5glva7gr2f75ab34-1410833878.tcloudbaseapp.com/tankgame/
+🎮 **在线游戏地址**：https://huijin-5glva7gr2f75ab34-1410833878.tcloudbaseapp.com/
 
 ### 部署信息
 
 - **环境ID**: huijin-5glva7gr2f75ab34
 - **环境名称**: huijin
-- **部署路径**: /tankgame
+- **部署文件**: index.html
 - **静态网站域名**: https://huijin-5glva7gr2f75ab34-1410833878.tcloudbaseapp.com
 - **状态**: 已上线
 
